@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="gl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="MemorIA, unha práctica persoal para capturar, conectar e conservar ideas en ficheiros Markdown.">
+<title>MemorIA · Un lugar para volver ás ideas</title>
+<style>
+:root { color-scheme:light; --paper:#f6f3eb; --ink:#222e28; --muted:#515e54; --line:#c9cbbf; --rust:#994631 }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font:1.04rem/1.65 system-ui,sans-serif }
+header, main, footer { width:min(1100px,88%); margin:auto }
+header,footer { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.25rem 0; border-bottom:1px solid var(--line) }
+.brand { font: bold 1.65rem Georgia,serif; text-decoration:none }
+a { color:inherit; text-underline-offset:.25em }
+nav { display:flex; gap:1.25rem; font-size:.9rem }
+a:hover { color:var(--rust) }
+a:focus-visible { outline:2px solid var(--rust); outline-offset:4px }
+.hero { position:relative; isolation:isolate; display:grid; grid-template-columns:1.3fr 1fr; align-items:center; gap:3%; padding:clamp(4rem,9vw,8rem) 0 }
+h1,h2,h3 { font-family:Georgia,serif; font-weight:400; line-height:1.08; margin:0; text-wrap:balance }
+h1 { font-size:clamp(3.3rem,7vw,6.6rem); letter-spacing:-.055em }
+h1 em { color:var(--rust); font-weight:400 }
+.hero p { max-width:32em; margin:1.5rem 0 0 }
+.garden { position:relative; aspect-ratio:1.1; overflow:hidden; background:repeating-radial-gradient(ellipse at 67% 67%,transparent 0 9px,#b8baa9 10px,transparent 11px 15px); border-radius:50% 50% 48% 52%; transform:rotate(-8deg) }
+.stone { position:absolute; width:34%; height:24%; left:49%; top:53%; border-radius:62% 44% 56% 40%; background:radial-gradient(ellipse at 25% 15%,#687466,#28352f 76%); box-shadow:3px 7px 7px #3a422944 }
+.stone.small { width:21%; height:15%; left:29%; top:40%; transform:rotate(-14deg) }
+section + section { padding:3.3rem 0; border-top:1px solid var(--line) }
+h2 { font-size:clamp(2rem,4vw,3.8rem); letter-spacing:-.045em }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2.4rem; margin-top:2rem }
+h3 { font-size:1.55rem }
+.grid p { color:var(--muted); margin:.7rem 0 0 }
+.route { margin:2rem 0; padding:1.1rem; background:#e4e9df; color:#344537; text-align:center; font-weight:600 }
+footer { border-top:1px solid var(--line); border-bottom:0; font-size:.85rem }
+@media(max-width:680px) { .hero {grid-template-columns:1fr;padding:3rem 0;gap:2rem} .garden {width:64%;justify-self:end} .grid {grid-template-columns:1fr;gap:1.6rem} nav {gap:.8rem} }
+</style>
+</head>
+<body>
+<header><a class="brand" href="#inicio">MemorIA</a><nav aria-label="Seccións"><a href="#filosofia">Filosofía</a><a href="#fluxo">Fluxo persoal</a></nav></header>
+<main id="inicio">
+<section class="hero"><div><h1>Un lugar para volver <em>ás ideas.</em></h1><p>MemorIA é unha memoria persoal feita de ficheiros Markdown. Escribes coas túas palabras, conectas o que vas aprendendo e gardas as notas no teu disco.</p></div><div class="garden" aria-hidden="true"><i class="stone"></i><i class="stone small"></i></div></section>
+<section id="filosofia"><h2>Unha carpeta chega para comezar.</h2><div class="grid">
+<article><h3>Escribir en aberto</h3><p>Cada nota é un ficheiro de texto. Podes abrila sen conexión, cambiar de editor e seguir lendo o que escribiches hai anos.</p></article>
+<article><h3>Conectar co tempo</h3><p>Captura unha pregunta cando aparece. Na revisión semanal, decide se pide unha acción ou se merece unha nota propia. Enlázaa con outra idea que lle dea contexto.</p></article>
+<article><h3>Escoller o que queda</h3><p>Se queres, a IA pode suxerir ligazóns entre as notas que lle deixes ler. Ti decides que conexión ten sentido e por que paga a pena gardala.</p></article>
+</div></section>
+<section id="fluxo"><h2>Do paseo ao escritorio.<br>Do escritorio ao paseo.</h2>
+<p class="route" aria-label="O portátil e o móbil sincronízanse nos dous sentidos a través do servidor">Portátil ↔ Servidor ↔ Móbil</p>
+<div class="grid"><article><h3>Capturo no móbil</h3><p>Nun paseo pregúntome por que lembro mellor unha ruta cando a debuxo. Escribo a pregunta na caixa de entrada, mesmo sen cobertura.</p></article>
+<article><h3>Penso no portátil</h3><p>Ao recuperar a conexión, Syncthing leva a captura ao servidor e de aí ao portátil. Na revisión, anoto unha acción para a próxima saída e enlazo a pregunta cunha nota sobre mapas.</p></article>
+<article><h3>Retomo onde estou</h3><p>A nota revisada volve ao móbil polo mesmo camiño. Na seguinte saída léoa, engado o que observei e continúo despois no portátil.</p></article></div>
+<p>O servidor permite que cada equipo se poña ao día ao conectarse. Unha copia de seguridade independente permite recuperar unha nota mesmo se o borrado chega a todos os dispositivos.</p></section>
+</main><footer><span>MemorIA</span><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.gl">CC BY-SA 4.0</a></footer>
+</body></html>

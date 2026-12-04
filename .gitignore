@@ -1,0 +1,7 @@
+.obsidian/
+.stversions/
+.stfolder/
+.stignore
+*.sync-conflict-*
+.DS_Store
+Thumbs.db
